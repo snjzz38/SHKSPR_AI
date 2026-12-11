@@ -12,7 +12,6 @@ The tools leverage a powerful **serverless architecture**, where the frontend ap
 
 Each application is designed to be fast, intuitive, and powerful.
 
--   ✍️ **AI Humanizer** — Make AI text sound natural, with tone and perspective controls.
 -   📝 **AI Summarizer** — Condense text, PDFs, images, or audio into clear summaries.
 -   🎓 **Study Guide Generator** — Auto-generate structured study guides and a companion quiz from your notes.
 -   🧠 **Quiz Builder** — Build interactive quizzes from any text or document.
